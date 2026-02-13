@@ -1,4 +1,5 @@
 #!/bin/bash
+# script made by kiradukund for ALU linux exam
 
 # this function runs if someone stops the script
 cleanup() {
