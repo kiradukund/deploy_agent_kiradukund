@@ -46,3 +46,6 @@ attendance_tracker_yourprojectname/
 
 i learned about mkdir, touch, cat, sed, trap and git
 to put this all together for the project bootstrapping lab.
+## video walkthrough link
+https://drive.google.com/file/d/1etH46C0oB0q61tzWMdHZFV5Z2Qou86C8/view?usp=sharing. 
+
